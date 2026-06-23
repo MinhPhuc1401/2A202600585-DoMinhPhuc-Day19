@@ -1,0 +1,37 @@
+{
+  "documents_loaded": 70,
+  "chunks_created": 1735,
+  "triples_extracted": 1172,
+  "graph_nodes": 1821,
+  "graph_edges": 1172,
+  "top_relations": {
+    "PROVIDES": 16,
+    "REPORTED": 13,
+    "MARKET_SHARE": 12,
+    "INCLUDES": 11,
+    "SALES_GROWTH": 10,
+    "OFFERS": 8,
+    "INCREASED": 8,
+    "DECLINED": 8,
+    "IS": 7,
+    "ACHIEVED": 7,
+    "ACCOUNTS_FOR": 7,
+    "SUPPORTS": 7
+  },
+  "total_runtime_seconds": 1259.846,
+  "extraction_method": "deepseek",
+  "llm_mode_requested": true,
+  "llm_extraction_requested": true,
+  "max_llm_chars_per_doc": 10000,
+  "benchmark_runtime_seconds": 138.324,
+  "deepseek_calls": 109,
+  "approx_llm_tokens": 527526,
+  "used_llm": true,
+  "outputs": {
+    "triples": "outputs\\triples.csv",
+    "graph": "outputs\\graph.gpickle",
+    "graph_image": "outputs\\knowledge_graph.png",
+    "evaluation": "outputs\\evaluation_results.csv",
+    "metrics": "outputs\\cost_time_summary.json"
+  }
+}
